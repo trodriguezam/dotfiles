@@ -8,6 +8,7 @@ export XDG_CACHE_HOME="$HOME/Library/Caches"
 
 export EDITOR=nvim
 export VISUAL=nvim
+export LESS="-siRN --use-color --no-histdups"
 
 export CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME/claude"
 
