@@ -22,5 +22,5 @@ typeset -U path
 path=($HOME/.local/bin $BUN_INSTALL/bin $path)
 export PATH
 
-# Variables GUI apps also get (copied by local.entorno.plist).
+# Variables GUI apps also get
 launchd_vars=(XDG_CONFIG_HOME XDG_DATA_HOME XDG_STATE_HOME XDG_CACHE_HOME CLAUDE_CONFIG_DIR)
