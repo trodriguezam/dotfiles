@@ -1,0 +1,38 @@
+# FONT
+font-family = Menlo
+# fallback
+font-family = FiraCode Nerd Font Mono
+font-size = 13
+font-thicken = true
+
+# THEME
+theme = Everforest Dark Med
+background-opacity = 0.9
+background-blur = macos-glass-regular
+split-divider-color = #a7c080
+
+# CURSOR
+cursor-style = block
+cursor-style-blink = false
+mouse-hide-while-typing = true
+
+# KEY BINDINGS
+# TODO
+config-file = keybinds.ghostty
+
+# WINDOW
+window-padding-balance = true
+window-theme = dark
+window-save-state = always
+
+# SHELL INTEGRATION (zsh)
+shell-integration-features = no-cursor,no-sudo,title,no-ssh-env,no-ssh-terminfo,path
+
+# MacOS
+macos-option-as-alt = left
+macos-icon = chalkboard
+macos-icon-ghost-color = #A7C080
+
+# MISC
+auto-update = download
+auto-update-channel = stable

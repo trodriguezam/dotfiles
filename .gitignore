@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/ghostty/
+!/nvim/
+!/rex/
+!/tmux/
+!/zsh/
+
+# written by `rex terminfo setup`
+/rex/ssh_config
+/rex/terminfo-hosts
