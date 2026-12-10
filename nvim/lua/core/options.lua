@@ -1,5 +1,14 @@
 local o = vim.opt
 
+-- Misc
+o.showmode = false
+o.backspace = "indent,eol,nostop"
+
+-- Fold
+o.foldmethod = "indent"
+o.foldcolumn = "auto"
+o.foldlevelstart = 99
+
 -- Line numbers
 o.number = true
 o.relativenumber = true
@@ -16,6 +25,10 @@ o.smartindent = true
 -- Long lines
 o.linebreak = true
 o.breakindent = true
+
+-- Borders for floating windows and the popup menu.
+o.winborder = "rounded"
+o.pumborder = "rounded"
 
 -- Search
 o.ignorecase = true

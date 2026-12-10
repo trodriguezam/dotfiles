@@ -20,9 +20,9 @@ local function ignored_in(dir)
 end
 
 local function highlights()
-  vim.api.nvim_set_hl(0, "OilDir", { fg = "#7fbbb3", bold = true })
-  vim.api.nvim_set_hl(0, "OilDirIcon", { fg = "#7fbbb3" })
-  vim.api.nvim_set_hl(0, "OilGitIgnored", { fg = "#4f585e" })
+  vim.api.nvim_set_hl(0, "OilDir", { ctermfg = 4, bold = true }) -- as in ls
+  vim.api.nvim_set_hl(0, "OilDirIcon", { ctermfg = 4 })
+  vim.api.nvim_set_hl(0, "OilGitIgnored", { ctermfg = 239 })
 end
 highlights()
 vim.api.nvim_create_autocmd("ColorScheme", { callback = highlights })
@@ -47,8 +47,8 @@ return {
     columns = { "icon" },
     win_options = {
       signcolumn = "no",
-      number = false,
-      relativenumber = false,
+      number = true,
+      relativenumber = true,
       cursorcolumn = false,
       foldcolumn = "0",
       spell = false,
@@ -81,7 +81,7 @@ return {
       ["<C-l>"] = false,
       ["<C-s>"] = { "actions.select", opts = { vertical = true } },
       ["q"] = { "actions.close", mode = "n" },
-      ["<Esc>"] = { "actions.close", mode = "n" },
+      ["<Esc>"] = false
     },
   },
 }

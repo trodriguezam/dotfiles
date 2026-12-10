@@ -15,6 +15,7 @@ return {
   },
   opts = {
     "fzf-native",
+    fzf_colors = true, -- fzf takes its colors from Neovim's groups (colors/rex.lua)
     winopts = {
       height = 0.85,
       width = 0.85,
