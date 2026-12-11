@@ -1,4 +1,4 @@
---          ==PANE==
+--          <*> PANE <*>
 -- split
 rex.bind("alt+shift+cmd+h", "pane.split.left")
 rex.bind("alt+shift+cmd+j", "pane.split.down")
@@ -46,16 +46,27 @@ rex.bind("shift+ctrl+k", "client.prompt.previous")
 rex.bind("shift+pageup", "client.scroll.page_up")
 rex.bind("shift+pagedown", "client.scroll.page_down")
 
---          ==TAB==
+--          <*> TAB <*>
+-- rename
 rex.bind("shift+cmd+/", "client.tab.rename")
 
---         ==SESSION==
+--          <*> SESSION <*>
+-- rename
 rex.bind("ctrl+cmd+/", "session.rename")
+
+-- navigation
 rex.bind("ctrl+cmd+]", "session.next")
 rex.bind("ctrl+cmd+[", "session.previous")
 
---          ==VIEW==
+--          <*> VIEW <*>
+-- config
 rex.bind("shift+cmd+r", "client.config.reload")
 
---           ==APP==
+--          <*> APP <*>
+-- quick terminal
 rex.bind("ctrl+alt+cmd+space", "client.quick_terminal.toggle")
+
+--          <*> CUSTOM <*>
+-- claude
+rex.bind("ctrl+cmd+s", "copy_claude_session_id")
+
