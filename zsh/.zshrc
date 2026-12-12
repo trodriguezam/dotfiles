@@ -103,10 +103,9 @@ bindkey -M menuselect 'l' vi-forward-char
 source $ZDOTDIR/prompt.zsh
 
 # FUNCTIONS AND ALIASES
-autoload -Uz ls  # functions/ls
-
-alias la='ls -la'
-alias lt='tree -L 2 --dirsfirst -F'
+alias ls='eza'
+alias la='eza --classify=auto --long --icons=auto --all --sort=Name --group-directories-first --modified --total-size'
+alias lt='eza --classify=auto --long --icons=auto --all --sort=Name --group-directories-first --modified --total-size --tree --level 2'
 alias rm='rm -i'
 
 # TERMINAL INTEGRATION

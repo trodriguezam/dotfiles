@@ -12,7 +12,7 @@ vim.cmd.highlight("clear")
 vim.g.colors_name = "rex"
 vim.o.termguicolors = false
 
-local r = dofile((vim.env.XDG_CONFIG_HOME or vim.env.HOME .. "/.config") .. "/rex/roles.lua")
+local r = dofile((vim.env.XDG_CONFIG_HOME or vim.env.HOME .. "/.config") .. "/rex/lua/roles.lua")
 local bg, fg = r.background, r.text
 
 local function hi(group, spec) vim.api.nvim_set_hl(0, group, spec) end
