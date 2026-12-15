@@ -222,6 +222,10 @@ local groups = {
   FzfLuaTabMarker = { ctermfg = 3 },
   FzfLuaLivePrompt = { ctermfg = 5 },
   FzfLuaLiveSym = { ctermfg = 5 },
+
+  -- nvim-treesitter-context: a bar pinned to the top, like the status bar
+  TreesitterContext = { ctermbg = r.surface.bar },
+  TreesitterContextLineNumber = { ctermfg = r.dim, ctermbg = r.surface.bar },
 }
 
 for group, spec in pairs(groups) do hi(group, spec) end
