@@ -23,9 +23,11 @@ return {
 			window = { border = "rounded" },
 		},
 		sources = {
-			default = { "lsp", "path", "buffer" },
+			default = { "lsp", "path" },
 			providers = {
+				path = { fallbacks = {} },
 				lsp = {
+					fallbacks = {},
 					transform_items = function(_, items)
 						local Snippet = require("blink.cmp.types").CompletionItemKind.Snippet
 						return vim.tbl_filter(function(item)
