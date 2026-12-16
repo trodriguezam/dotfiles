@@ -10,12 +10,6 @@ map("i", "<M-f>", "<C-Right>", { desc = "Word forward" })
 map("i", "<C-a>", "<Home>", { desc = "Line start" })
 map("i", "<C-e>", "<End>", { desc = "Line end" })
 
--- Splits
-map("n", "<C-h>", "<C-w>h", { desc = "Go to left split" })
-map("n", "<C-j>", "<C-w>j", { desc = "Go to lower split" })
-map("n", "<C-k>", "<C-w>k", { desc = "Go to upper split" })
-map("n", "<C-l>", "<C-w>l", { desc = "Go to right split" })
-
 -- Move by screen line on wrapped lines, by real line with a count
 map("n", "j", "v:count == 0 ? 'gj' : 'j'", { expr = true, desc = "Down (screen line)" })
 map("n", "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, desc = "Up (screen line)" })
