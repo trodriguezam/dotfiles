@@ -53,6 +53,8 @@ rex.bind("shift+cmd+/", "client.tab.rename")
 --          <*> SESSION <*>
 -- rename
 rex.bind("ctrl+cmd+/", "session.rename")
+rex.bind("ctrl+alt+[", "session.collapse")
+rex.bind("ctrl+alt+]", "session.expand")
 
 -- navigation
 rex.bind("ctrl+cmd+]", "session.next")
